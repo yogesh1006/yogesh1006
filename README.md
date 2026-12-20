@@ -27,4 +27,4 @@ I’m a Senior Analyst at Accenture with 6.5+ years in software development. I t
 
 ## Connect with me
 
-[Portfolio](https://yogeshk-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/yogesh-kasliwal) · [Email](mailto:yogeshkasliwal707@gmail.com)
+[Portfolio](https://yogesh-kasliwal-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/yogesh-kasliwal) · [Email](mailto:yogeshkasliwal707@gmail.com)
